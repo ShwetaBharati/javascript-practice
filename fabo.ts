@@ -6,6 +6,8 @@ function fibonacci(n: number): number[] {
     }
 
     console.log("fibonacci(10)");
+    return series.slice(0, n);
+    console.log("fibonacci(10)");
 }
 
 console.log(fibonacci(10));
